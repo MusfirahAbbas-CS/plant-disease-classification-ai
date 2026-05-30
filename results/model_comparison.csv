@@ -1,0 +1,4 @@
+Model,Test Accuracy,Macro F1 Score,Weighted F1 Score
+MobileNetV3Large,97.47%,97.48%,97.48%
+EfficientNetV2B0,96.55%,96.54%,96.54%
+ConvNeXtTiny,97.18%,97.17%,97.17%
